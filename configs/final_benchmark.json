@@ -1,0 +1,66 @@
+{
+  "benchmark_name": "multimodal_fusion_noise_robustness",
+  "datasets": [
+    "baby_products",
+    "sports_and_outdoors",
+    "clothing_shoes_and_jewelry"
+  ],
+  "noise_levels": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "corruption_modalities": [
+    "image",
+    "text"
+  ],
+  "replicates": [
+    {
+      "replicate": 1,
+      "model_seed": 42,
+      "corruption_seed": 2026
+    },
+    {
+      "replicate": 2,
+      "model_seed": 43,
+      "corruption_seed": 2027
+    },
+    {
+      "replicate": 3,
+      "model_seed": 44,
+      "corruption_seed": 2028
+    },
+    {
+      "replicate": 4,
+      "model_seed": 45,
+      "corruption_seed": 2029
+    },
+    {
+      "replicate": 5,
+      "model_seed": 46,
+      "corruption_seed": 2030
+    }
+  ],
+  "metrics": [
+    "recall@10",
+    "ndcg@10",
+    "recall@20",
+    "ndcg@20"
+  ],
+  "selection_metric": "ndcg@20",
+  "semantic_k": 10,
+  "quality_k": 20,
+  "evaluation": {
+    "model_selection": "validation_only",
+    "final_reporting": "test_only_after_configuration_freeze",
+    "full_ranking": true
+  },
+  "corruption": {
+    "type": "random_item_feature_replacement",
+    "nested_levels": true,
+    "interactions_unchanged": true,
+    "other_modality_unchanged": true
+  }
+}

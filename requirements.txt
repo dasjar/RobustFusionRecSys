@@ -1,0 +1,13 @@
+torch==2.5.1
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+pillow==11.3.0
+requests==2.32.5
+tqdm==4.67.1
+matplotlib==3.9.4
+seaborn==0.13.0
+networkx==3.2.1
+pyarrow==21.0.0
+transformers>=4.40,<5

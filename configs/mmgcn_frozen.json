@@ -1,0 +1,29 @@
+{
+  "model": "MMGCN",
+  "reference": "Wei et al., ACM Multimedia 2019",
+  "official_commit": "41b3bc3f16bdb4a173ca6f5cc97fe397cda360de",
+  "id_dim": 64,
+  "modality_dim": 256,
+  "aggregation": "mean",
+  "combination": "concat",
+  "gcn_blocks": 3,
+  "has_id": true,
+  "modalities": ["image", "text"],
+  "fusion": "arithmetic_mean_image_text",
+  "optimizer": "Adam",
+  "selection_metric": "validation_ndcg@20",
+  "datasets": {
+    "baby_products": {
+      "learning_rate": 0.0001,
+      "reg_weight": 0.00001
+    },
+    "sports_and_outdoors": {
+      "learning_rate": 0.0001,
+      "reg_weight": 0.0001
+    },
+    "clothing_shoes_and_jewelry": {
+      "learning_rate": 0.00005,
+      "reg_weight": 0.0001
+    }
+  }
+}

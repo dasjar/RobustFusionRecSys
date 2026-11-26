@@ -1,0 +1,7 @@
+task_id,dataset,part_idx,n_parts,clip_input_file
+0,baby_products,0,1,data/processed/final_benchmarks/item_metadata/baby_products_clip_inputs.csv.gz
+1,sports_and_outdoors,0,2,data/processed/final_benchmarks/item_metadata/sports_and_outdoors_clip_inputs.csv.gz
+2,sports_and_outdoors,1,2,data/processed/final_benchmarks/item_metadata/sports_and_outdoors_clip_inputs.csv.gz
+3,clothing_shoes_and_jewelry,0,3,data/processed/final_benchmarks/item_metadata/clothing_shoes_and_jewelry_clip_inputs.csv.gz
+4,clothing_shoes_and_jewelry,1,3,data/processed/final_benchmarks/item_metadata/clothing_shoes_and_jewelry_clip_inputs.csv.gz
+5,clothing_shoes_and_jewelry,2,3,data/processed/final_benchmarks/item_metadata/clothing_shoes_and_jewelry_clip_inputs.csv.gz

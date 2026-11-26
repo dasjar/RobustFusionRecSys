@@ -1,0 +1,29 @@
+{
+  "model": "LATTICE",
+  "reference": "Zhang et al., ACM Multimedia 2021",
+  "official_commit": "1b72fe7a74de28ce78e4ff4008bd05b9ea55c57b",
+  "embedding_dim": 64,
+  "feat_embed_dim": 64,
+  "topk": 10,
+  "ui_layers": 2,
+  "item_layers": 1,
+  "optimizer": "Adam",
+  "selection_metric": "validation_ndcg@20",
+  "datasets": {
+    "baby_products": {
+      "learning_rate": 0.0005,
+      "reg_weight": 0.00001,
+      "lambda_coeff": 0.7
+    },
+    "sports_and_outdoors": {
+      "learning_rate": 0.0005,
+      "reg_weight": 0.00001,
+      "lambda_coeff": 0.9
+    },
+    "clothing_shoes_and_jewelry": {
+      "learning_rate": 0.0005,
+      "reg_weight": 0.00001,
+      "lambda_coeff": 0.9
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model_name": "openai/clip-vit-base-patch32",
+  "output_model_name": "openai_clip_vit_b32",
+  "embedding_dimension": 512,
+  "text_source": "product title followed by product features",
+  "max_text_tokens": 77,
+  "embeddings_l2_normalized": true,
+  "image_source": "locally cached Amazon product metadata image",
+  "datasets": {
+    "baby_products": {
+      "n_parts": 1,
+      "clip_input_file": "data/processed/final_benchmarks/item_metadata/baby_products_clip_inputs.csv.gz"
+    },
+    "sports_and_outdoors": {
+      "n_parts": 2,
+      "clip_input_file": "data/processed/final_benchmarks/item_metadata/sports_and_outdoors_clip_inputs.csv.gz"
+    },
+    "clothing_shoes_and_jewelry": {
+      "n_parts": 3,
+      "clip_input_file": "data/processed/final_benchmarks/item_metadata/clothing_shoes_and_jewelry_clip_inputs.csv.gz"
+    }
+  }
+}

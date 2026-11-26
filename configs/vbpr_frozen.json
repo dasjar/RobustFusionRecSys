@@ -1,0 +1,28 @@
+{
+  "model": "VBPR",
+  "reference": "He and McAuley, AAAI 2016",
+  "visual_features": "OpenAI CLIP ViT-B/32 frozen image embeddings",
+  "optimizer": "SGD",
+  "lambda_E": 0.0,
+  "selection_metric": "validation_ndcg@20",
+  "datasets": {
+    "baby_products": {
+      "latent_dim": 40,
+      "visual_dim": 40,
+      "learning_rate": 0.05,
+      "lambda_theta": 0.1
+    },
+    "sports_and_outdoors": {
+      "latent_dim": 40,
+      "visual_dim": 40,
+      "learning_rate": 0.05,
+      "lambda_theta": 0.1
+    },
+    "clothing_shoes_and_jewelry": {
+      "latent_dim": 10,
+      "visual_dim": 10,
+      "learning_rate": 0.05,
+      "lambda_theta": 0.1
+    }
+  }
+}
